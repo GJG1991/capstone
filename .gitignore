@@ -1,0 +1,21 @@
+# Airtight allowlist: ignore EVERYTHING by default, then re-allow only the
+# six deliverable notebooks, the README, and this file. Nothing else — data,
+# docx writeups, milestone drafts, peer reviews, conda env, caches — can be
+# committed even with `git add -A`.
+
+# 1) Ignore everything at the repo root
+/*
+
+# 2) Re-allow these specific entries
+!.gitignore
+!README.md
+!notebooks/
+
+# 3) Inside notebooks/, ignore all, then allow only the 6 notebooks
+notebooks/*
+!notebooks/week1_polynomial_interactions.ipynb
+!notebooks/week2_regularization.ipynb
+!notebooks/week3_PCR.ipynb
+!notebooks/week4_logisticregression.ipynb
+!notebooks/week5_svm.ipynb
+!notebooks/week6_decision_trees_random_forests.ipynb
